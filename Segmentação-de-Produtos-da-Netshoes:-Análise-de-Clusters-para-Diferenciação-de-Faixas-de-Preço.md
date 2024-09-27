@@ -39,7 +39,7 @@ Para entender melhor os dados a primeira função a ser usada será: str(dados) 
 str(dados)
 ```
 
-![Informações registros](https://github.com/GislaineMart)
+![Informações dos dados](https://github.com/GislaineMartins/Projeto_Netshoes/blob/master/Netshoes/img/str.png)
 
 **4. Preparação para Clustering:** <br>
 **5. Aplicação do Algoritmo de Clustering:** <br> 
