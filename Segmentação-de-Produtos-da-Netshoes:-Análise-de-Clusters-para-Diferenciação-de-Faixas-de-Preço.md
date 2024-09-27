@@ -5,10 +5,10 @@ Este projeto foi desenvolvido com o objetivo de segmentar os preços dos produto
 
 ## Metodologia
 **1. Carregar dados:**<br> 
-**2. Limpeza dos dados:** 
-**3. Análise exploratória dos dados:** 
-**4. Preparação para Clustering:** 
-**5. Aplicação do Algoritmo de Clustering:** 
-**6. Análise e Interpretação dos Clusters:** 
-**7. Segmentação dos Produtos:** 
-**8. Conclusão:** 
+**2. Limpeza dos dados:** <br> 
+**3. Análise exploratória dos dados:** <br> 
+**4. Preparação para Clustering:** <br>
+**5. Aplicação do Algoritmo de Clustering:** <br> 
+**6. Análise e Interpretação dos Clusters:** <br>
+**7. Segmentação dos Produtos:** <br>
+**8. Conclusão:** <br>
