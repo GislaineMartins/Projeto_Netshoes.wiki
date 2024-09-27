@@ -15,6 +15,14 @@ install.packages("readxl")
 install.packages("factoextra") # utilizado para modelo de cluster
 ```
 
+**Utilização das bibliotecas**
+```bash
+library(tidyverse)
+library(stringr)
+library(readxl)
+library(factoextra)
+```
+
 **2. Limpeza dos dados:** <br> 
 **3. Análise exploratória dos dados:** <br> 
 **4. Preparação para Clustering:** <br>
