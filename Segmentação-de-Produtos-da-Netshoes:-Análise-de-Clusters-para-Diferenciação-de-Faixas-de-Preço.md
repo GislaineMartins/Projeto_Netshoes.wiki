@@ -33,6 +33,7 @@ Para limpeza de dados foi necessário criar scripts em python para excluir linha
 aspas duplas, também veio nomes de forma de pagamentos da descrição do produto. Sendo assim, foi necessário excluir essas linhas. O arquivo de script pode ser encontrado na raiz do projeto com o nome: _script_remover_linhas_em_branco_
 
 **3. Análise exploratória dos dados:** <br> 
+Para entender melhor os dados a primeira função a ser usada será: str(dados) para verificar os tipos dos dados. 
 **4. Preparação para Clustering:** <br>
 **5. Aplicação do Algoritmo de Clustering:** <br> 
 **6. Análise e Interpretação dos Clusters:** <br>
