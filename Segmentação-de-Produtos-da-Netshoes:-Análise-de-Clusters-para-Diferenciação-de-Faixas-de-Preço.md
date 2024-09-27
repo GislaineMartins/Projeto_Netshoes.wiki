@@ -29,6 +29,9 @@ dados <- read_excel("netshoes_dados_import.xlsx")
 ```
 
 **2. Limpeza dos dados:** <br> 
+Para limpeza de dados foi necessário criar scripts em python para excluir linhas com dados sujos, por exemplo: na coluna nome veio linha com 
+aspas duplas, também veio nomes de forma de pagamentos da descrição do produto. Sendo assim, foi necessário excluir essas linhas. O arquivo de script pode ser encontrado na raiz do projeto com o nome: "script_remover_linhas_em_branco"
+
 **3. Análise exploratória dos dados:** <br> 
 **4. Preparação para Clustering:** <br>
 **5. Aplicação do Algoritmo de Clustering:** <br> 
