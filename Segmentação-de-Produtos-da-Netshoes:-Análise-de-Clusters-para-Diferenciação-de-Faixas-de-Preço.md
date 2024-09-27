@@ -7,6 +7,14 @@ Este projeto foi desenvolvido com o objetivo de segmentar os preços dos produto
 **1. Carregar dados:**<br> 
 Os dados utilizados neste projeto foram extraídos diretamente do site da Netshoes utilizando a técnica de web scraping. A coleta concentrou-se em tênis masculinos, resultando em uma base de dados que contém dois campos principais: a descrição dos tênis e o preço. O código para extração dos dados foi escrito em Python, aproveitando a flexibilidade dessa linguagem para automação de tarefas. No entanto, todos os scripts de análise e processamento subsequentes foram desenvolvidos em R, explorando suas capacidades para manipulação de dados e visualização.
 
+**Instalação de pacotes utlizadados**
+```bash
+install.packages("tidyverse")
+install.packages("stringr")
+install.packages("readxl")
+install.packages("factoextra") # utilizado para modelo de cluster
+```
+
 **2. Limpeza dos dados:** <br> 
 **3. Análise exploratória dos dados:** <br> 
 **4. Preparação para Clustering:** <br>
