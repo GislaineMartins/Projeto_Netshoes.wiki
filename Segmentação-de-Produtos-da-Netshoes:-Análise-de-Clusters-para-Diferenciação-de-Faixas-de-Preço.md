@@ -41,6 +41,10 @@ str(dados)
 
 ![Informações dos dados](https://github.com/GislaineMartins/Projeto_Netshoes/blob/master/Netshoes/img/str.png)
 
+Como essa função é possível verificar que os dados são: numéricos e caracteres
+
+**CONTINUAR NO 3.1**
+
 **4. Preparação para Clustering:** <br>
 **5. Aplicação do Algoritmo de Clustering:** <br> 
 **6. Análise e Interpretação dos Clusters:** <br>
