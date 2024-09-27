@@ -23,6 +23,11 @@ library(readxl)
 library(factoextra)
 ```
 
+**Carregamento dos dados**
+```bash
+dados <- read_excel("netshoes_dados_import.xlsx")
+```
+
 **2. Limpeza dos dados:** <br> 
 **3. Análise exploratória dos dados:** <br> 
 **4. Preparação para Clustering:** <br>
