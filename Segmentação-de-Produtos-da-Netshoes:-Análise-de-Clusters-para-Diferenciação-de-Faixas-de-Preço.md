@@ -41,7 +41,7 @@ str(dados)
 
 ![Informações dos dados](https://github.com/GislaineMartins/Projeto_Netshoes/blob/master/Netshoes/img/str.png)
 
-Como essa função é possível verificar que os dados são: numéricos e caracteres
+Como essa função é possível verificar que os dados são: **numéricos** e **caracteres**
 
 **CONTINUAR NO 3.1**
 
