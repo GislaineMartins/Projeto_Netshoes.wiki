@@ -52,7 +52,7 @@ ggplot(data = dados) +
   labs(title = "Histograma dos Valores dos Tênis", x = "Preço (R$)", y = "Contagem") +
   theme_minimal()
 ```
-![Histograma](#)
+![Histograma](https://github.com/GislaineMartins/Projeto_Netshoes/blob/master/Netshoes/img/histograma.png)
 
 **4. Preparação para Clustering:** <br>
 **5. Aplicação do Algoritmo de Clustering:** <br> 
