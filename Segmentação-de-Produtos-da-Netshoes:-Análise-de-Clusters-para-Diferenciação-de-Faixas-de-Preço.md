@@ -172,9 +172,9 @@ Exportação dos dados segmentados para análises futuras
 
 **7.1) Segmentação dos produtos(tênis):** <br>
 Baseado nas estatísticas dos clusters, pode-se definir:
-**Cluster 1:** Preços mais baixos (Acessível)
-**Cluster 2:** Preços intermediários
-**Cluster 3:** Preços mais altos (Premium)
+**Cluster 1:** Preços mais baixos (Acessível) <br>
+**Cluster 2:** Preços intermediários <br>
+**Cluster 3:** Preços mais altos (Premium) <br>
 
 **7.2) Exportar os Resultados:** <br>
  Exportação dos dados segmentados para análises futuras
