@@ -78,6 +78,15 @@ Como vamos focar apenas no preço, selecionamos essa variável para o clustering
 dados_num <- dados %>%
   select(Valor)
 ```
+**4.2) Normalização dos Dados** <br>
+A normalização é importante para que a variável de preço contribua de maneira adequada para o clustering.
+
+```bash
+# Normalizar os dados
+dados_norm <- scale(dados_num)
+```
+
+
 
 
 
