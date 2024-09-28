@@ -97,6 +97,8 @@ fviz_nbclust(dados_norm, kmeans, method = "wss") +
 ```
 ![Elbow Method](https://github.com/GislaineMartins/Projeto_Netshoes/blob/master/Netshoes/img/Elbow_Method.png)
 
+O Elbow Method sugere que 3 é o número ideal de clusters porque após esse ponto, a diminuição na WSS começa a se estabilizar (formando um "cotovelo" no gráfico). A linha vertical tracejada ajuda a visualizar exatamente onde esse ponto ocorre.
+
 
 
 
