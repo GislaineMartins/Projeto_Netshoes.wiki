@@ -153,10 +153,18 @@ ggplot(dados, aes(x = factor(Cluster), y = Valor, fill = factor(Cluster))) +
 ```
 ![Visualização_clusters](https://github.com/GislaineMartins/Projeto_Netshoes/blob/master/Netshoes/img/Visualizacao_clusters.png)
 
+**6.4) histogramas separados para cada cluster**
 
- 
-
-
+```bash
+ggplot(data = dados, aes(x = Valor)) +
+  geom_histogram(binwidth = 100, fill = "skyblue", color = "black") +
+  facet_wrap(~ Cluster, ncol = 1) +  # Cria uma coluna de histogramas, um para cada cluster
+  labs(title = "Distribuição de Preços dos Tênis por Cluster",
+       x = "Preço (R$)",
+       y = "Contagem") +
+  theme_minimal() 
+```
+![histograma_por_cluster](#)
 
 **7. Segmentação dos Produtos:** <br>
 **8. Conclusão:** <br>
