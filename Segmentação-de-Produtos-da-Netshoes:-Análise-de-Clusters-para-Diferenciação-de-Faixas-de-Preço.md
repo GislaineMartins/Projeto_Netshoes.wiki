@@ -59,7 +59,7 @@ Através do gráfico é possível perceber que a maioria dos ténis estão e uma
 ggplot(data = dados, mapping = aes(y = Valor)) +
   geom_boxplot()
 ```
-![Histograma](#)
+![Boxplot](https://github.com/GislaineMartins/Projeto_Netshoes/blob/master/Netshoes/img/boxplot.png)
 
   
 
