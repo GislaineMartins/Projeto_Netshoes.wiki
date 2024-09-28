@@ -141,7 +141,20 @@ Visualização dos clusters nos dados.
 
 ![Visualização_clusters_dados](https://github.com/GislaineMartins/Projeto_Netshoes/blob/master/Netshoes/img/tabela_cluster.png)
 
+**6.3) Visualização dos clusters com Boxplot**
 
+```bash
+ggplot(dados, aes(x = factor(Cluster), y = Valor, fill = factor(Cluster))) +
+  geom_boxplot() +
+  labs(title = "Boxplot dos Clusters de Preço dos Tênis",
+       x = "Cluster",
+       y = "Preço (R$)") +
+  theme_minimal()
+```
+![Visualização_clusters](#)
+
+
+ 
 
 
 
