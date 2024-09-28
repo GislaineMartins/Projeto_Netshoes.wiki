@@ -43,7 +43,16 @@ str(dados)
 
 Como essa função é possível verificar que os dados são: **numéricos** e **caracteres**
 
-**CONTINUAR NO 3.1**
+**3.1 Visualização das distribuições** <br> 
+Como os dados são continuos podemos utilizar um histograma para a verificação da distribuição dos dados
+
+```bash
+ggplot(data = dados) +
+  geom_histogram(mapping = aes(x = Valor), binwidth = 100, fill = "blue", color = "black") +
+  labs(title = "Histograma dos Valores dos Tênis", x = "Preço (R$)", y = "Contagem") +
+  theme_minimal()
+```
+![Histograma](#)
 
 **4. Preparação para Clustering:** <br>
 **5. Aplicação do Algoritmo de Clustering:** <br> 
