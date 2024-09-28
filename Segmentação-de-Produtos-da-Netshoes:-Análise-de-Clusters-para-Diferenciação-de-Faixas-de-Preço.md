@@ -69,12 +69,19 @@ principais. Primeiramente, durante o processo de raspagem de dados utilizando a 
 dados <- dados %>%
   filter(Valor != 0)
 ```
-
-
-  
-
-
 **4. Preparação para Clustering:** <br>
+**4.1) Seleção de variáveis** <br>
+Como vamos focar apenas no preço, selecionamos essa variável para o clustering.
+
+```bash
+# Selecionar a variável de preço
+dados_num <- dados %>%
+  select(Valor)
+```
+
+
+
+
 **5. Aplicação do Algoritmo de Clustering:** <br> 
 **6. Análise e Interpretação dos Clusters:** <br>
 **7. Segmentação dos Produtos:** <br>
