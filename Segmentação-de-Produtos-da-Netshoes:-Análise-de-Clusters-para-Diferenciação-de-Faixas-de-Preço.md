@@ -166,5 +166,5 @@ ggplot(data = dados, aes(x = Valor)) +
 ```
 ![histograma_por_cluster](https://github.com/GislaineMartins/Projeto_Netshoes/blob/master/Netshoes/img/histograma_por_cluster.png)
 
-**7. Segmentação dos Produtos:** <br>
+**7. Segmentação dos Produtos:** (continuar aqui)<br>
 **8. Conclusão:** <br>
