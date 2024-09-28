@@ -109,8 +109,24 @@ fviz_nbclust(dados_norm, kmeans, method = "silhouette") +
 
 O número ideal de clusters geralmente corresponde ao valor de k que maximiza a média do coeficiente de silhueta. Este valor indica o agrupamento que, em média, tem os pontos mais bem ajustados ao seu próprio cluster e mais mal ajustados aos outros clusters.
 
-
 **5. Aplicação do Algoritmo de Clustering:** <br> 
+Vamos definir o número de clusters como 3 e adicionar uma coluna de cluster na base de dados.
+
+```bash
+set.seed(123)  # Para reprodutibilidade
+kmeans_result <- kmeans(dados_norm, centers = 3, nstart = 25)
+
+# Adicionar os clusters aos dados originais
+dados$Cluster <- kmeans_result$cluster
+```
+
+
+
+
+
+
+
+
 **6. Análise e Interpretação dos Clusters:** <br>
 **7. Segmentação dos Produtos:** <br>
 **8. Conclusão:** <br>
