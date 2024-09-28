@@ -167,5 +167,12 @@ ggplot(data = dados, aes(x = Valor)) +
 ```
 ![histograma_por_cluster](https://github.com/GislaineMartins/Projeto_Netshoes/blob/master/Netshoes/img/histograma_por_cluster.png)
 
-**7. Segmentação dos Produtos:** (continuar aqui)<br>
+**7. Segmentação dos Produtos:** <br>
+Exportação dos dados segmentados para análises futuras
+
+```bash
+# Exportar para um arquivo CSV
+write.csv(dados, "clustered_tenis.csv", row.names = FALSE)
+```
+
 **8. Conclusão:** <br>
