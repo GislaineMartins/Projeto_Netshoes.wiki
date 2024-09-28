@@ -105,7 +105,7 @@ O Elbow Method sugere que 3 é o número ideal de clusters porque após esse pon
 fviz_nbclust(dados_norm, kmeans, method = "silhouette") +
   labs(title = "Silhouette Analysis para Determinação do Número de Clusters", x = "Numero de cluster", y = "Largura média da silhueta")
 ```
-![Silhouette Analysis](#)
+![Silhouette Analysis](https://github.com/GislaineMartins/Projeto_Netshoes/blob/master/Netshoes/img/Silhouette_Analysis.png)
 
 O número ideal de clusters geralmente corresponde ao valor de k que maximiza a média do coeficiente de silhueta. Este valor indica o agrupamento que, em média, tem os pontos mais bem ajustados ao seu próprio cluster e mais mal ajustados aos outros clusters.
 
