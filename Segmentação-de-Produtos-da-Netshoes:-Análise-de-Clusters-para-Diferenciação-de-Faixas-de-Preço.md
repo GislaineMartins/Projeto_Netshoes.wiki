@@ -53,6 +53,16 @@ ggplot(data = dados) +
   theme_minimal()
 ```
 ![Histograma](https://github.com/GislaineMartins/Projeto_Netshoes/blob/master/Netshoes/img/histograma.png)
+Através do gráfico é possível perceber que a maioria dos ténis estão e uma faixa de ZERO a 500 reais.Outra alternativa para exibir a distribuição de uma variável contínua é usando o boxplot.
+
+```bash
+ggplot(data = dados, mapping = aes(y = Valor)) +
+  geom_boxplot()
+```
+![Histograma](#)
+
+  
+
 
 **4. Preparação para Clustering:** <br>
 **5. Aplicação do Algoritmo de Clustering:** <br> 
