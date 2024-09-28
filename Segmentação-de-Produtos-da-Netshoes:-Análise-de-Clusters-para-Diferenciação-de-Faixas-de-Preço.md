@@ -176,3 +176,8 @@ write.csv(dados, "clustered_tenis.csv", row.names = FALSE)
 ```
 
 **8. Conclusão:** <br>
+Neste estudo, fpo realizado uma análise de clustering para segmentar produtos de tênis com base em suas características de preço. Identificou-se três clusters distintos, representando segmentos de mercado premium, intermediário e acessível. Essa segmentação não apenas fornece insights sobre as preferências dos consumidores, mas também oferece oportunidades para personalizar estratégias de marketing e recomendações de produtos.
+
+Embora tenhamos obtido resultados significativos, é importante considerar as limitações da análise, como a dependência dos dados disponíveis e a possibilidade de variação em futuros conjuntos de dados. Recomenda-se que estudos futuros explorem técnicas de clustering adicionais e incluam variáveis como marca e tipo de calçado para um entendimento mais completo.
+
+Em suma, a segmentação de mercado através de clustering é uma ferramenta poderosa que pode ajudar empresas a tomar decisões mais estratégicas e direcionadas, melhorando a experiência do cliente e potencializando as vendas.
