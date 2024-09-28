@@ -164,7 +164,7 @@ ggplot(data = dados, aes(x = Valor)) +
        y = "Contagem") +
   theme_minimal() 
 ```
-![histograma_por_cluster](#)
+![histograma_por_cluster](https://github.com/GislaineMartins/Projeto_Netshoes/blob/master/Netshoes/img/histograma_por_cluster.png)
 
 **7. Segmentação dos Produtos:** <br>
 **8. Conclusão:** <br>
