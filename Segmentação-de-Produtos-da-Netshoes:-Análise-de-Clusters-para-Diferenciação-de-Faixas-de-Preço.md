@@ -170,13 +170,21 @@ ggplot(data = dados, aes(x = Valor)) +
 **7. Segmentação dos Produtos:** <br>
 Exportação dos dados segmentados para análises futuras
 
+**7.1) Segmentação dos produtos(tênis):** <br>
+Baseado nas estatísticas dos clusters, pode-se definir:
+**Cluster 1:** Preços mais baixos (Acessível)
+**Cluster 2:** Preços intermediários
+**Cluster 3:** Preços mais altos (Premium)
+
+**7.2) Exportar os Resultados:** <br>
+ Exportação dos dados segmentados para análises futuras
 ```bash
 # Exportar para um arquivo CSV
 write.csv(dados, "clustered_tenis.csv", row.names = FALSE)
 ```
 
 **8. Conclusão:** <br>
-Neste estudo, fpo realizado uma análise de clustering para segmentar produtos de tênis com base em suas características de preço. Identificou-se três clusters distintos, representando segmentos de mercado premium, intermediário e acessível. Essa segmentação não apenas fornece insights sobre as preferências dos consumidores, mas também oferece oportunidades para personalizar estratégias de marketing e recomendações de produtos.
+Neste estudo, fpo realizado uma análise de clustering para segmentar produtos de tênis masculinos com base em suas características de preço. Identificou-se três clusters distintos, representando segmentos de mercado premium, intermediário e acessível. Essa segmentação não apenas fornece insights sobre as preferências dos consumidores, mas também oferece oportunidades para personalizar estratégias de marketing e recomendações de produtos.
 
 Embora tenhamos obtido resultados significativos, é importante considerar as limitações da análise, como a dependência dos dados disponíveis e a possibilidade de variação em futuros conjuntos de dados. Recomenda-se que estudos futuros explorem técnicas de clustering adicionais e incluam variáveis como marca e tipo de calçado para um entendimento mais completo.
 
