@@ -85,8 +85,17 @@ A normalização é importante para que a variável de preço contribua de manei
 # Normalizar os dados
 dados_norm <- scale(dados_num)
 ```
+**4.3) Determinação do Número de Clusters** <br>
+Foi utilizadado os métodos como o Elbow Method ou a Silhouette Analysis para determinar o número ideal de clusters.
 
+**4.3.1) Calculo de número de clusters usando o Elbow Method** <br>
 
+```bash
+fviz_nbclust(dados_norm, kmeans, method = "wss") +
+  geom_vline(xintercept = 3, linetype = 2) +  # Ajuste conforme o gráfico
+  labs(title = "Elbow Method para Determinação do Número de Clusters", x = "Número de Cluster", y= "Total dentro do quadro")
+```
+![Elbow Method](#)
 
 
 
