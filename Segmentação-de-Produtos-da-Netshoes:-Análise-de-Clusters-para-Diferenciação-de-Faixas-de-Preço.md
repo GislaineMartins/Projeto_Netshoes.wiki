@@ -151,7 +151,7 @@ ggplot(dados, aes(x = factor(Cluster), y = Valor, fill = factor(Cluster))) +
        y = "Preço (R$)") +
   theme_minimal()
 ```
-![Visualização_clusters](#)
+![Visualização_clusters](https://github.com/GislaineMartins/Projeto_Netshoes/blob/master/Netshoes/img/Visualizacao_clusters.png)
 
 
  
