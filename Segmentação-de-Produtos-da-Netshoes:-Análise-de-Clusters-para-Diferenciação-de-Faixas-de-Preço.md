@@ -136,6 +136,10 @@ dados %>%
 
 ![Resumo_clusters](https://github.com/GislaineMartins/Projeto_Netshoes/blob/master/Netshoes/img/Resumo_clusters.png)
 
+**6.2) Visualização dos Clusters** <br>
+Visualização dos clusters nos dados.
+
+![Visualização_clusters_dados](#)
 
 
 
