@@ -95,7 +95,7 @@ fviz_nbclust(dados_norm, kmeans, method = "wss") +
   geom_vline(xintercept = 3, linetype = 2) +  # Ajuste conforme o gráfico
   labs(title = "Elbow Method para Determinação do Número de Clusters", x = "Número de Cluster", y= "Total dentro do quadro")
 ```
-![Elbow Method](#)
+![Elbow Method](https://github.com/GislaineMartins/Projeto_Netshoes/blob/master/Netshoes/img/Elbow_Method.png)
 
 
 
