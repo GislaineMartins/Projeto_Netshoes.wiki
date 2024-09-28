@@ -134,7 +134,7 @@ dados %>%
   )
 ```
 
-![Resumo_clusters](#)
+![Resumo_clusters](https://github.com/GislaineMartins/Projeto_Netshoes/blob/master/Netshoes/img/Resumo_clusters.png)
 
 
 
