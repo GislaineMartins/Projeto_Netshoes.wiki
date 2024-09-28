@@ -120,13 +120,26 @@ kmeans_result <- kmeans(dados_norm, centers = 3, nstart = 25)
 dados$Cluster <- kmeans_result$cluster
 ```
 
-
-
-
-
-
-
-
 **6. Análise e Interpretação dos Clusters:** <br>
+**6.1) Resumo dos clusters** <br>
+
+```bash
+dados %>%
+  group_by(Cluster) %>%
+  summarise(
+    Quantidade = n(),
+    Media_Preco = mean(Valor),
+    Min_Preco = min(Valor),
+    Max_Preco = max(Valor)
+  )
+```
+
+![Resumo_clusters](#)
+
+
+
+
+
+
 **7. Segmentação dos Produtos:** <br>
 **8. Conclusão:** <br>
