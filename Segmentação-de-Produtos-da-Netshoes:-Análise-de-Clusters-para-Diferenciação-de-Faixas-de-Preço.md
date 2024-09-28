@@ -62,7 +62,14 @@ ggplot(data = dados, mapping = aes(y = Valor)) +
 ![Boxplot](https://github.com/GislaineMartins/Projeto_Netshoes/blob/master/Netshoes/img/boxplot.png)
 
 É possível observar que existe uma grande quantidade de valores zero. A quantidade de valores zero observados nos dados pode ser atribuída a duas causas 
-principais. Primeiramente, durante o processo de raspagem de dados utilizando a técnica de web scraping, o script pode não ter concedido tempo suficiente para que a barra de rolagem carregasse todos os produtos na página. Isso pode resultar na captura de informações incompletas, levando a registos com valores nulos ou zero. Em segundo lugar, algumas descrições de tênis podem simplesmente não ter informações de preço disponíveis, o que também contribuiria para a presença de zeros nos dados. Esses fatores destacam a importância de garantir uma coleta de dados robusta e a necessidade de verificar a integridade das informações obtidas durante o processo de raspagem. Como o objetivo do trabalho é fazer uma segmentação utilizando os preços, vamos excluir as informações que contém prços com valor ZERO.
+principais. Primeiramente, durante o processo de raspagem de dados utilizando a técnica de web scraping, o script pode não ter concedido tempo suficiente para que a barra de rolagem carregasse todos os produtos na página. Isso pode resultar na captura de informações incompletas, levando a registos com valores nulos ou zero. Em segundo lugar, algumas descrições de tênis podem simplesmente não ter informações de preço disponíveis, o que também contribuiria para a presença de zeros nos dados. Esses fatores destacam a importância de garantir uma coleta de dados robusta e a necessidade de verificar a integridade das informações obtidas durante o processo de raspagem. Como o objetivo do trabalho é fazer uma segmentação utilizando os preços, vamos excluir as informações que contém preços com valor ZERO.
+
+**3.2 Excluindo linhas com valores ZERO** <br> 
+```bash
+dados <- dados %>%
+  filter(Valor != 0)
+```
+
 
   
 
