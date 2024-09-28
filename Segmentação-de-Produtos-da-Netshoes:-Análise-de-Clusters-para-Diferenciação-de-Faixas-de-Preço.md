@@ -171,7 +171,7 @@ ggplot(data = dados, aes(x = Valor)) +
 Exportação dos dados segmentados para análises futuras
 
 **7.1) Segmentação dos produtos(tênis):** <br>
-Baseado nas estatísticas dos clusters, pode-se definir:
+Baseado nas estatísticas dos clusters, pode-se definir: <br>
 **Cluster 1:** Preços mais baixos (Acessível) <br>
 **Cluster 2:** Preços intermediários <br>
 **Cluster 3:** Preços mais altos (Premium) <br>
